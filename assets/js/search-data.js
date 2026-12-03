@@ -169,7 +169,7 @@ ninja.data = [{
         
           title: "Delegation, Discomfort and Decisions!",
         
-        description: "It&#39;s so easy to get lost in othe&#39;s thoughts or even our own ideas, is there a way to take this up? And why should we worry about whether",
+        description: "It&#39;s so easy to get lost in other&#39;s thoughts or even our own ideas, is there a way to take this up? And why should we worry about it.",
         section: "Posts",
         handler: () => {
           
