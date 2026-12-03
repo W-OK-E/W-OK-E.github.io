@@ -7,10 +7,23 @@ img: https://raw.githubusercontent.com/W-OK-E/mjx_rl_go2/main/doc/gif/go2-veloci
 importance: 1
 category: research
 github: https://github.com/W-OK-E/mjx_rl_go2
+demo: https://w-ok-e.github.io/mjx_rl_go2/
 avoid_scaling: true
 ---
 
 # Unitree RL Mjlab
+
+<div class="my-3">
+  <a class="btn btn-outline-primary" href="https://w-ok-e.github.io/mjx_rl_go2/">Open browser simulator</a>
+  <a class="btn btn-outline-primary" href="https://github.com/W-OK-E/mjx_rl_go2/blob/main/browser/POLICY_INTERFACE.md">Policy adapter API</a>
+</div>
+
+The Go2 simulator runs MuJoCo WASM entirely in your browser. Explore reference
+replay and torque-limited PD control; compatible policy adapters can attach to
+the same simulator. The state-token Residual LocoTransformer is being trained;
+replay and PD are labelled separately from learned policy control. The policy
+inspector appears below the simulation and shows measured activity only when
+an attached adapter provides it.
 
 
 ## ✳️ Overview
