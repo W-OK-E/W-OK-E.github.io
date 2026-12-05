@@ -44,6 +44,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
+        },{id: "nav-manimations",
+          title: "Manimations",
+          description: "The only anime I like.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/manimations/";
+          },
         },{id: "post-notes-from-the-floor-cypher-india-summit",
         
           title: "Notes from the Floor: Cypher India Summit",
@@ -336,6 +343,16 @@ ninja.data = [{
           description: "Automated government tender submissions using Selenium.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/10_tender/";
+            },},{id: "projects-manimations",
+          title: 'Manimations',
+          description: "Mathematical and computer science ideas made visible with Manim.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/manimations/";
+            },},{id: "projects-cleangs",
+          title: 'CleanGS',
+          description: "Pareto-guided post-hoc cleanup of 3D Gaussian Splatting scenes, without retraining.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/clean-gs/";
             },},{id: "projects-unitree-gov2-mujoco-rl-mjx",
           title: 'Unitree Gov2 Mujoco RL (MJX)',
           description: "Unitree Go2 MuJoCo simulations ported to XLA for massive RL training speedups.",
